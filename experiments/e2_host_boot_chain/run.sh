@@ -28,7 +28,7 @@ mkdir -p "$WORK" "$OUT"; cd "$WORK"
 
 if [ "$STEP" = build ]; then
   set -e
-  [ -f u-boot/Makefile ] || git clone -q --depth 1 -b "$UBOOT_TAG" https://github.com/u-boot/u-boot
+  [ -f u-boot/Makefile ] || git -c advice.detachedHead=false clone -q --depth 1 -b "$UBOOT_TAG" https://github.com/u-boot/u-boot
   cd u-boot
   make -s qemu_arm64_defconfig CROSS_COMPILE=$CROSS
   scripts/kconfig/merge_config.sh -m .config "$HERE/uboot.fragment" >/dev/null

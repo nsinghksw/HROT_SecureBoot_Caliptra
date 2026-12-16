@@ -32,7 +32,7 @@ INITRD=""; [ -f "$BOOT/initramfs8" ] && INITRD="$BOOT/initramfs8"
 dtc -q -I fs -O dtb -o live.dtb /proc/device-tree     # live DT with the TPM/UART/SPI overlays applied
 
 # --- U-Boot
-[ -f u-boot/Makefile ] || git clone -q --depth 1 -b "$UBOOT_TAG" https://github.com/u-boot/u-boot
+[ -f u-boot/Makefile ] || git -c advice.detachedHead=false clone -q --depth 1 -b "$UBOOT_TAG" https://github.com/u-boot/u-boot
 cd u-boot
 make -s rpi_arm64_defconfig
 cp "$HERE/uboot-rpi.fragment" /tmp/hrot.fragment

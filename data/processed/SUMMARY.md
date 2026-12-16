@@ -59,4 +59,4 @@
 | LMS_SHA256_H10_W4 | 3 | 220.1 | 197.2 | 239.2 |
 | LMS_SHA256_H10_W8 | 3 | 1727.0 | 1365.6 | 2317.1 |
 
-E5 CPU: 12th Gen Intel(R) Core(TM) i7-1250U (inside an Ubuntu 22.04 Linux virtual machine)
+E5 CPU: 12th Gen Intel(R) Core(TM) i7-1250U

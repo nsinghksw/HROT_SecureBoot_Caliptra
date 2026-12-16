@@ -28,7 +28,8 @@ if [ "$STEP" = build ]; then
 fi
 TS=$(date -u +%Y%m%dT%H%M%SZ)
 { echo "utc=$TS"; echo "liboqs_commit=$LIBOQS_COMMIT"; openssl version; uname -srm;
-  grep -m1 "model name" /proc/cpuinfo; echo "cpus=$(nproc)"; } > "$OUT/e5_environment_$TS.txt"
+  grep -m1 "model name" /proc/cpuinfo; echo "cpus=$(nproc)"; . /etc/os-release; echo "os=$PRETTY_NAME";
+  if command -v systemd-detect-virt >/dev/null; then echo "virt=$(systemd-detect-virt 2>/dev/null || true)"; fi; } > "$OUT/e5_environment_$TS.txt"
 openssl speed -seconds "$SECS" ecdsap384 > "$OUT/e5_openssl_ecdsap384_$TS.txt" 2>&1
 ./liboqs/build/tests/speed_sig --duration "$SECS" ML-DSA-44 > "$OUT/e5_liboqs_mldsa44_$TS.txt" 2>&1
 ./liboqs/build/tests/speed_sig --duration "$SECS" ML-DSA-65 > "$OUT/e5_liboqs_mldsa65_$TS.txt" 2>&1
