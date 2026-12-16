@@ -1,0 +1,11 @@
+ver - 0x13
+asym - 0x00000080
+hash - 0x00000002
+meas_hash - 0x00000004
+dhe - 0x0010
+aead - 0x0002
+exe_conn - 0x0000001e
+exe_session - 0x00000021
+connect success!
+ERROR: do_authentication_via_spdm - 80020001
+Client stopped

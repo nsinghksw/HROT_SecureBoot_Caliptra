@@ -1,0 +1,595 @@
+
+running 1 test
+test test_image_validation::test_invalid_pqc_key_type ... warning: unstable feature specified for `-Ctarget-feature`: `relax`
+  |
+  = note: this feature is not stably supported; its behavior can change in the future
+
+warning: unstable feature specified for `-Ctarget-feature`: `unaligned-scalar-mem`
+  |
+  = note: this feature is not stably supported; its behavior can change in the future
+
+warning: unstable feature specified for `-Ctarget-feature`: `relax`
+  |
+  = note: this feature is not stably supported; its behavior can change in the future
+
+warning: unstable feature specified for `-Ctarget-feature`: `unaligned-scalar-mem`
+  |
+  = note: this feature is not stably supported; its behavior can change in the future
+
+warning: unstable feature specified for `-Ctarget-feature`: `relax`
+  |
+  = note: this feature is not stably supported; its behavior can change in the future
+
+warning: unstable feature specified for `-Ctarget-feature`: `unaligned-scalar-mem`
+  |
+  = note: this feature is not stably supported; its behavior can change in the future
+
+          0 writing to cptra_bootfsm_go
+          1 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+    163,944 UART: 
+    163,958 UART: Running Caliptra ROM ...
+    164,316 UART: 
+    164,828 UART: [state] WD Timer not started. Device not locked for debugging
+    166,286 UART: [kat] AES-GCM
+    171,757 UART: [kat] KDF-CMAC
+    178,859 UART: [state] LifecycleState = Unprovisioned
+    179,884 UART: [state] DebugLocked = No
+    180,403 UART: [state] WD Timer not started. Device not locked for debugging
+    181,475 UART: [kat] SHA2-256
+  1,741,912 UART: ROM Digest: 15C18918CE2B0CBBBA69473100868008F82B526BD1C05BFB0F869ADB84F53978
+  1,744,436 UART: [kat] ++
+  1,744,570 UART: [kat] sha1
+  1,748,523 UART: [kat] SHA2-256
+  1,750,420 UART: [kat] SHA2-384
+  1,753,048 UART: [kat] SHA2-512
+  1,756,132 UART: [kat] SHA2-512-ACC
+  1,757,996 UART: [kat] SHAKE-256
+  1,758,793 UART: [kat] CSRNG
+  1,758,986 UART: [kat] ECC-384
+  1,771,470 UART: [kat] ECDH
+  1,774,045 UART: [kat] HMAC-384Kdf
+  1,778,757 UART: [kat] HMAC-512Kdf
+  1,783,801 UART: [kat] HKDF-384
+  1,793,576 UART: [kat] HKDF-512
+  1,804,116 UART: [kat] AES-GCM
+  1,809,175 UART: [kat] KDF-CMAC
+  1,813,515 UART: [kat] LMS
+  2,072,505 UART: [kat] MLDSA87
+  2,357,331 UART: [kat] --
+  2,358,917 UART: [cold-reset] ++
+  2,361,276 UART: [idev] ++
+  2,361,424 UART: [idev] CDI.KEYID = 6
+  2,361,749 UART: [idev] ECC SUBJECT.KEYID = 7, MLDSA SUBJECT.KEYID = 8
+  2,362,550 UART: [idev] UDS.KEYID = 0
+  2,371,071 UART: [idev] Erasing UDS.KEYID = 0
+  2,530,847 UART: [idev] Sha1 KeyId Algorithm
+  2,543,478 UART: [idev] Sha1 KeyId Algorithm
+  2,684,763 UART: [idev] --
+  2,692,394 UART: [ldev] ++
+  2,692,542 UART: [ldev] CDI.KEYID = 6
+  2,692,864 UART: [ldev] ECC SUBJECT.KEYID = 5, MLDSA SUBJECT.KEYID = 4
+  2,693,667 UART: [ldev] ECC AUTHORITY.KEYID = 7, MLDSA AUTHORITY.KEYID = 8
+  2,694,554 UART: [ldev] FE.KEYID = 1
+  2,695,104 UART: [ldev] Deriving DOT_STABLE_IDEV.KEYID = 0
+  2,704,703 UART: [ldev] Erasing FE.KEYID = 1
+  2,705,507 UART: [ldev] Deriving DOT_STABLE_LDEV.KEYID = 1
+  2,935,181 UART: [ldev] Signing Cert ECC AUTHORITY.KEYID = 7
+  3,007,358 UART: [ldev] Signing Cert MLDSA AUTHORITY.KEYID = 8
+  3,058,816 UART: [ldev] --
+  3,069,684 UART: [fwproc] Wait for Commands...
+  3,070,830 UART: [fwproc] Recv command 0x46574c44
+  3,071,821 UART: [fwproc] Received Image of size 231936 bytes
+  3,117,461 UART: Fatal Error: 0x000B0049
+  3,118,335 >>> mbox cmd response: failed
+  3,118,335 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,340 >>> mbox cmd response: failed
+  3,118,340 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,345 >>> mbox cmd response: failed
+  3,118,345 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,350 >>> mbox cmd response: failed
+  3,118,350 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,355 >>> mbox cmd response: failed
+  3,118,355 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,360 >>> mbox cmd response: failed
+  3,118,360 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,365 >>> mbox cmd response: failed
+  3,118,365 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,370 >>> mbox cmd response: failed
+  3,118,370 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,375 >>> mbox cmd response: failed
+  3,118,375 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,380 >>> mbox cmd response: failed
+  3,118,380 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,385 >>> mbox cmd response: failed
+  3,118,385 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,390 >>> mbox cmd response: failed
+  3,118,390 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,395 >>> mbox cmd response: failed
+  3,118,395 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,400 >>> mbox cmd response: failed
+  3,118,400 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,405 >>> mbox cmd response: failed
+  3,118,405 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,410 >>> mbox cmd response: failed
+  3,118,410 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,415 >>> mbox cmd response: failed
+  3,118,415 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,420 >>> mbox cmd response: failed
+  3,118,420 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,425 >>> mbox cmd response: failed
+  3,118,425 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,430 >>> mbox cmd response: failed
+  3,118,430 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,435 >>> mbox cmd response: failed
+  3,118,435 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,440 >>> mbox cmd response: failed
+  3,118,440 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,445 >>> mbox cmd response: failed
+  3,118,445 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,450 >>> mbox cmd response: failed
+  3,118,450 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,455 >>> mbox cmd response: failed
+  3,118,455 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,460 >>> mbox cmd response: failed
+  3,118,460 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,465 >>> mbox cmd response: failed
+  3,118,465 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,470 >>> mbox cmd response: failed
+  3,118,470 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,475 >>> mbox cmd response: failed
+  3,118,475 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,480 >>> mbox cmd response: failed
+  3,118,480 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,485 >>> mbox cmd response: failed
+  3,118,485 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,490 >>> mbox cmd response: failed
+  3,118,490 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,495 >>> mbox cmd response: failed
+  3,118,495 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,500 >>> mbox cmd response: failed
+  3,118,500 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,505 >>> mbox cmd response: failed
+  3,118,505 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,510 >>> mbox cmd response: failed
+  3,118,510 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,515 >>> mbox cmd response: failed
+  3,118,515 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,520 >>> mbox cmd response: failed
+  3,118,520 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,525 >>> mbox cmd response: failed
+  3,118,525 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,530 >>> mbox cmd response: failed
+  3,118,530 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,535 >>> mbox cmd response: failed
+  3,118,535 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,540 >>> mbox cmd response: failed
+  3,118,540 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,545 >>> mbox cmd response: failed
+  3,118,545 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,550 >>> mbox cmd response: failed
+  3,118,550 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,555 >>> mbox cmd response: failed
+  3,118,555 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,560 >>> mbox cmd response: failed
+  3,118,560 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,565 >>> mbox cmd response: failed
+  3,118,565 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,570 >>> mbox cmd response: failed
+  3,118,570 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,575 >>> mbox cmd response: failed
+  3,118,575 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,580 >>> mbox cmd response: failed
+  3,118,580 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,585 >>> mbox cmd response: failed
+  3,118,585 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,590 >>> mbox cmd response: failed
+  3,118,590 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,595 >>> mbox cmd response: failed
+  3,118,595 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,600 >>> mbox cmd response: failed
+  3,118,600 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,605 >>> mbox cmd response: failed
+  3,118,605 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,610 >>> mbox cmd response: failed
+  3,118,610 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,615 >>> mbox cmd response: failed
+  3,118,615 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,620 >>> mbox cmd response: failed
+  3,118,620 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,625 >>> mbox cmd response: failed
+  3,118,625 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,630 >>> mbox cmd response: failed
+  3,118,630 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,635 >>> mbox cmd response: failed
+  3,118,635 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,640 >>> mbox cmd response: failed
+  3,118,640 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,645 >>> mbox cmd response: failed
+  3,118,645 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,650 >>> mbox cmd response: failed
+  3,118,650 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,655 >>> mbox cmd response: failed
+  3,118,655 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,660 >>> mbox cmd response: failed
+  3,118,660 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,665 >>> mbox cmd response: failed
+  3,118,665 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,670 >>> mbox cmd response: failed
+  3,118,670 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,675 >>> mbox cmd response: failed
+  3,118,675 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,680 >>> mbox cmd response: failed
+  3,118,680 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,685 >>> mbox cmd response: failed
+  3,118,685 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,690 >>> mbox cmd response: failed
+  3,118,690 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,695 >>> mbox cmd response: failed
+  3,118,695 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,700 >>> mbox cmd response: failed
+  3,118,700 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,705 >>> mbox cmd response: failed
+  3,118,705 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,710 >>> mbox cmd response: failed
+  3,118,710 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,715 >>> mbox cmd response: failed
+  3,118,715 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,720 >>> mbox cmd response: failed
+  3,118,720 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,725 >>> mbox cmd response: failed
+  3,118,725 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,730 >>> mbox cmd response: failed
+  3,118,730 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,735 >>> mbox cmd response: failed
+  3,118,735 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,740 >>> mbox cmd response: failed
+  3,118,740 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,745 >>> mbox cmd response: failed
+  3,118,745 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,750 >>> mbox cmd response: failed
+  3,118,750 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,755 >>> mbox cmd response: failed
+  3,118,755 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,760 >>> mbox cmd response: failed
+  3,118,760 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,765 >>> mbox cmd response: failed
+  3,118,765 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,770 >>> mbox cmd response: failed
+  3,118,770 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,775 >>> mbox cmd response: failed
+  3,118,775 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,780 >>> mbox cmd response: failed
+  3,118,780 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,785 >>> mbox cmd response: failed
+  3,118,785 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,790 >>> mbox cmd response: failed
+  3,118,790 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,795 >>> mbox cmd response: failed
+  3,118,795 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,800 >>> mbox cmd response: failed
+  3,118,800 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,805 >>> mbox cmd response: failed
+  3,118,805 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,810 >>> mbox cmd response: failed
+  3,118,810 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,815 >>> mbox cmd response: failed
+  3,118,815 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,820 >>> mbox cmd response: failed
+  3,118,820 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,825 >>> mbox cmd response: failed
+  3,118,825 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,830 >>> mbox cmd response: failed
+  3,118,830 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,835 >>> mbox cmd response: failed
+  3,118,835 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,840 >>> mbox cmd response: failed
+  3,118,840 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,845 >>> mbox cmd response: failed
+  3,118,845 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,850 >>> mbox cmd response: failed
+  3,118,850 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,855 >>> mbox cmd response: failed
+  3,118,855 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,860 >>> mbox cmd response: failed
+  3,118,860 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,865 >>> mbox cmd response: failed
+  3,118,865 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,870 >>> mbox cmd response: failed
+  3,118,870 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,875 >>> mbox cmd response: failed
+  3,118,875 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,880 >>> mbox cmd response: failed
+  3,118,880 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,885 >>> mbox cmd response: failed
+  3,118,885 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,890 >>> mbox cmd response: failed
+  3,118,890 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,895 >>> mbox cmd response: failed
+  3,118,895 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,900 >>> mbox cmd response: failed
+  3,118,900 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,905 >>> mbox cmd response: failed
+  3,118,905 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,910 >>> mbox cmd response: failed
+  3,118,910 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,915 >>> mbox cmd response: failed
+  3,118,915 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,920 >>> mbox cmd response: failed
+  3,118,920 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,925 >>> mbox cmd response: failed
+  3,118,925 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,930 >>> mbox cmd response: failed
+  3,118,930 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,935 >>> mbox cmd response: failed
+  3,118,935 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,940 >>> mbox cmd response: failed
+  3,118,940 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,945 >>> mbox cmd response: failed
+  3,118,945 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,950 >>> mbox cmd response: failed
+  3,118,950 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,955 >>> mbox cmd response: failed
+  3,118,955 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,960 >>> mbox cmd response: failed
+  3,118,960 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,965 >>> mbox cmd response: failed
+  3,118,965 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,970 >>> mbox cmd response: failed
+  3,118,970 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,975 >>> mbox cmd response: failed
+  3,118,975 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,980 >>> mbox cmd response: failed
+  3,118,980 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,985 >>> mbox cmd response: failed
+  3,118,985 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,990 >>> mbox cmd response: failed
+  3,118,990 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,118,995 >>> mbox cmd response: failed
+  3,118,995 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,000 >>> mbox cmd response: failed
+  3,119,000 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,005 >>> mbox cmd response: failed
+  3,119,005 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,010 >>> mbox cmd response: failed
+  3,119,010 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,015 >>> mbox cmd response: failed
+  3,119,015 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,020 >>> mbox cmd response: failed
+  3,119,020 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,025 >>> mbox cmd response: failed
+  3,119,025 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,030 >>> mbox cmd response: failed
+  3,119,030 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,035 >>> mbox cmd response: failed
+  3,119,035 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,040 >>> mbox cmd response: failed
+  3,119,040 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,045 >>> mbox cmd response: failed
+  3,119,045 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,050 >>> mbox cmd response: failed
+  3,119,050 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,055 >>> mbox cmd response: failed
+  3,119,055 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,060 >>> mbox cmd response: failed
+  3,119,060 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,065 >>> mbox cmd response: failed
+  3,119,065 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,070 >>> mbox cmd response: failed
+  3,119,070 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,075 >>> mbox cmd response: failed
+  3,119,075 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,080 >>> mbox cmd response: failed
+  3,119,080 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,085 >>> mbox cmd response: failed
+  3,119,085 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,090 >>> mbox cmd response: failed
+  3,119,090 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,095 >>> mbox cmd response: failed
+  3,119,095 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,100 >>> mbox cmd response: failed
+  3,119,100 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,105 >>> mbox cmd response: failed
+  3,119,105 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,110 >>> mbox cmd response: failed
+  3,119,110 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,115 >>> mbox cmd response: failed
+  3,119,115 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,120 >>> mbox cmd response: failed
+  3,119,120 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,125 >>> mbox cmd response: failed
+  3,119,125 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,130 >>> mbox cmd response: failed
+  3,119,130 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,135 >>> mbox cmd response: failed
+  3,119,135 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,140 >>> mbox cmd response: failed
+  3,119,140 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,145 >>> mbox cmd response: failed
+  3,119,145 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,150 >>> mbox cmd response: failed
+  3,119,150 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,155 >>> mbox cmd response: failed
+  3,119,155 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,160 >>> mbox cmd response: failed
+  3,119,160 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,165 >>> mbox cmd response: failed
+  3,119,165 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,170 >>> mbox cmd response: failed
+  3,119,170 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,175 >>> mbox cmd response: failed
+  3,119,175 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,180 >>> mbox cmd response: failed
+  3,119,180 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,185 >>> mbox cmd response: failed
+  3,119,185 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,190 >>> mbox cmd response: failed
+  3,119,190 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,195 >>> mbox cmd response: failed
+  3,119,195 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,200 >>> mbox cmd response: failed
+  3,119,200 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,205 >>> mbox cmd response: failed
+  3,119,205 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,210 >>> mbox cmd response: failed
+  3,119,210 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,215 >>> mbox cmd response: failed
+  3,119,215 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,220 >>> mbox cmd response: failed
+  3,119,220 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,225 >>> mbox cmd response: failed
+  3,119,225 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,230 >>> mbox cmd response: failed
+  3,119,230 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,235 >>> mbox cmd response: failed
+  3,119,235 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,240 >>> mbox cmd response: failed
+  3,119,240 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,245 >>> mbox cmd response: failed
+  3,119,245 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,250 >>> mbox cmd response: failed
+  3,119,250 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,255 >>> mbox cmd response: failed
+  3,119,255 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,260 >>> mbox cmd response: failed
+  3,119,260 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,265 >>> mbox cmd response: failed
+  3,119,265 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,270 >>> mbox cmd response: failed
+  3,119,270 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,275 >>> mbox cmd response: failed
+  3,119,275 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,280 >>> mbox cmd response: failed
+  3,119,280 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,285 >>> mbox cmd response: failed
+  3,119,285 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,290 >>> mbox cmd response: failed
+  3,119,290 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,295 >>> mbox cmd response: failed
+  3,119,295 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,300 >>> mbox cmd response: failed
+  3,119,300 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,305 >>> mbox cmd response: failed
+  3,119,305 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,310 >>> mbox cmd response: failed
+  3,119,310 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,315 >>> mbox cmd response: failed
+  3,119,315 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,320 >>> mbox cmd response: failed
+  3,119,320 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,325 >>> mbox cmd response: failed
+  3,119,325 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,330 >>> mbox cmd response: failed
+  3,119,330 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,335 >>> mbox cmd response: failed
+  3,119,335 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,340 >>> mbox cmd response: failed
+  3,119,340 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,345 >>> mbox cmd response: failed
+  3,119,345 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,350 >>> mbox cmd response: failed
+  3,119,350 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,355 >>> mbox cmd response: failed
+  3,119,355 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,360 >>> mbox cmd response: failed
+  3,119,360 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,365 >>> mbox cmd response: failed
+  3,119,365 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,370 >>> mbox cmd response: failed
+  3,119,370 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,375 >>> mbox cmd response: failed
+  3,119,375 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,380 >>> mbox cmd response: failed
+  3,119,380 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,385 >>> mbox cmd response: failed
+  3,119,385 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,390 >>> mbox cmd response: failed
+  3,119,390 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,395 >>> mbox cmd response: failed
+  3,119,395 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,400 >>> mbox cmd response: failed
+  3,119,400 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,405 >>> mbox cmd response: failed
+  3,119,405 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,410 >>> mbox cmd response: failed
+  3,119,410 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,415 >>> mbox cmd response: failed
+  3,119,415 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,420 >>> mbox cmd response: failed
+  3,119,420 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,425 >>> mbox cmd response: failed
+  3,119,425 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,430 >>> mbox cmd response: failed
+  3,119,430 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,435 >>> mbox cmd response: failed
+  3,119,435 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,440 >>> mbox cmd response: failed
+  3,119,440 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,445 >>> mbox cmd response: failed
+  3,119,445 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,450 >>> mbox cmd response: failed
+  3,119,450 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,455 >>> mbox cmd response: failed
+  3,119,455 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,460 >>> mbox cmd response: failed
+  3,119,460 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,465 >>> mbox cmd response: failed
+  3,119,465 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,470 >>> mbox cmd response: failed
+  3,119,470 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,475 >>> mbox cmd response: failed
+  3,119,475 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,480 >>> mbox cmd response: failed
+  3,119,480 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,485 >>> mbox cmd response: failed
+  3,119,485 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,490 >>> mbox cmd response: failed
+  3,119,490 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,495 >>> mbox cmd response: failed
+  3,119,495 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,500 >>> mbox cmd response: failed
+  3,119,500 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,505 >>> mbox cmd response: failed
+  3,119,505 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,510 >>> mbox cmd response: failed
+  3,119,510 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,515 >>> mbox cmd response: failed
+  3,119,515 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,520 >>> mbox cmd response: failed
+  3,119,520 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,525 >>> mbox cmd response: failed
+  3,119,525 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,530 >>> mbox cmd response: failed
+  3,119,530 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,535 >>> mbox cmd response: failed
+  3,119,535 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,540 >>> mbox cmd response: failed
+  3,119,540 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,545 >>> mbox cmd response: failed
+  3,119,545 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,550 >>> mbox cmd response: failed
+  3,119,550 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,555 >>> mbox cmd response: failed
+  3,119,555 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,560 >>> mbox cmd response: failed
+  3,119,560 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,565 >>> mbox cmd response: failed
+  3,119,565 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,570 >>> mbox cmd response: failed
+  3,119,570 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,575 >>> mbox cmd response: failed
+  3,119,575 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,580 >>> mbox cmd response: failed
+  3,119,580 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,585 >>> mbox cmd response: failed
+  3,119,585 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,590 >>> mbox cmd response: failed
+  3,119,590 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+  3,119,595 >>> mbox cmd response: failed
+  3,119,595 [EMU] Caliptra Stack Usage Summary:
+  3,119,595 Image [0x00000000-0x00018000] used 76864 bytes (46016 bytes remaining)
+  3,119,595 Image [0x40000000-0x40008000] used 0 bytes (157696 bytes remaining)
+  3,119,595 Image [0x40008000-0x4003c800] used 0 bytes (157696 bytes remaining)
+ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 207 filtered out; finished in 21.37s
+

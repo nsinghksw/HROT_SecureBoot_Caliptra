@@ -1,0 +1,10 @@
+test class,tests,passed,failed
+Firmware SVN / anti-rollback,3,3,0
+Signature and PQC key-type checks,25,25,0
+Vendor/owner key identity and revocation,15,15,0
+Image and manifest integrity (digests),5,5,0
+"Image layout, load and entry bounds",33,33,0
+Debug-image / lifecycle policy,6,6,0
+DICE certificate generation,3,3,0
+ROM ECDSA / ML-DSA verify commands,2,2,0
+Total,92,92,0

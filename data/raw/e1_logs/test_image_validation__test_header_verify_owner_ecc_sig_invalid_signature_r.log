@@ -1,0 +1,144 @@
+
+running 1 test
+test test_image_validation::test_header_verify_owner_ecc_sig_invalid_signature_r ... warning: unstable feature specified for `-Ctarget-feature`: `relax`
+  |
+  = note: this feature is not stably supported; its behavior can change in the future
+
+warning: unstable feature specified for `-Ctarget-feature`: `unaligned-scalar-mem`
+  |
+  = note: this feature is not stably supported; its behavior can change in the future
+
+warning: unstable feature specified for `-Ctarget-feature`: `relax`
+  |
+  = note: this feature is not stably supported; its behavior can change in the future
+
+warning: unstable feature specified for `-Ctarget-feature`: `unaligned-scalar-mem`
+  |
+  = note: this feature is not stably supported; its behavior can change in the future
+
+warning: unstable feature specified for `-Ctarget-feature`: `relax`
+  |
+  = note: this feature is not stably supported; its behavior can change in the future
+
+warning: unstable feature specified for `-Ctarget-feature`: `unaligned-scalar-mem`
+  |
+  = note: this feature is not stably supported; its behavior can change in the future
+
+          0 writing to cptra_bootfsm_go
+          1 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+    163,944 UART: 
+    163,958 UART: Running Caliptra ROM ...
+    164,316 UART: 
+    164,928 UART: [state] WD Timer not started. Device not locked for debugging
+    166,362 UART: [kat] AES-GCM
+    171,641 UART: [kat] KDF-CMAC
+    178,941 UART: [state] LifecycleState = Unprovisioned
+    179,912 UART: [state] DebugLocked = No
+    180,415 UART: [state] WD Timer not started. Device not locked for debugging
+    181,599 UART: [kat] SHA2-256
+  1,741,902 UART: ROM Digest: 15C18918CE2B0CBBBA69473100868008F82B526BD1C05BFB0F869ADB84F53978
+  1,744,524 UART: [kat] ++
+  1,744,658 UART: [kat] sha1
+  1,748,599 UART: [kat] SHA2-256
+  1,750,496 UART: [kat] SHA2-384
+  1,753,194 UART: [kat] SHA2-512
+  1,756,336 UART: [kat] SHA2-512-ACC
+  1,758,200 UART: [kat] SHAKE-256
+  1,759,235 UART: [kat] CSRNG
+  1,759,428 UART: [kat] ECC-384
+  1,771,468 UART: [kat] ECDH
+  1,773,931 UART: [kat] HMAC-384Kdf
+  1,778,551 UART: [kat] HMAC-512Kdf
+  1,783,595 UART: [kat] HKDF-384
+  1,793,400 UART: [kat] HKDF-512
+  1,803,568 UART: [kat] AES-GCM
+  1,809,025 UART: [kat] KDF-CMAC
+  1,813,307 UART: [kat] LMS
+  2,072,297 UART: [kat] MLDSA87
+  2,356,594 UART: [kat] --
+  2,357,936 UART: [cold-reset] ++
+  2,360,293 UART: [idev] ++
+  2,360,441 UART: [idev] CDI.KEYID = 6
+  2,360,766 UART: [idev] ECC SUBJECT.KEYID = 7, MLDSA SUBJECT.KEYID = 8
+  2,361,567 UART: [idev] UDS.KEYID = 0
+  2,369,724 UART: [idev] Erasing UDS.KEYID = 0
+  2,529,381 UART: [idev] Sha1 KeyId Algorithm
+  2,542,006 UART: [idev] Sha1 KeyId Algorithm
+  2,683,205 UART: [idev] --
+  2,691,020 UART: [ldev] ++
+  2,691,168 UART: [ldev] CDI.KEYID = 6
+  2,691,490 UART: [ldev] ECC SUBJECT.KEYID = 5, MLDSA SUBJECT.KEYID = 4
+  2,692,293 UART: [ldev] ECC AUTHORITY.KEYID = 7, MLDSA AUTHORITY.KEYID = 8
+  2,693,180 UART: [ldev] FE.KEYID = 1
+  2,693,738 UART: [ldev] Deriving DOT_STABLE_IDEV.KEYID = 0
+  2,703,145 UART: [ldev] Erasing FE.KEYID = 1
+  2,703,993 UART: [ldev] Deriving DOT_STABLE_LDEV.KEYID = 1
+  2,933,386 UART: [ldev] Signing Cert ECC AUTHORITY.KEYID = 7
+  3,005,689 UART: [ldev] Signing Cert MLDSA AUTHORITY.KEYID = 8
+  3,056,755 UART: [ldev] --
+  3,067,601 UART: [fwproc] Wait for Commands...
+  3,068,667 UART: [fwproc] Recv command 0x46574c44
+  3,069,642 UART: [fwproc] Received Image of size 231936 bytes
+  3,454,122 UART: Fatal Error: 0x000B000F
+  3,454,997 >>> mbox cmd response: failed
+          0 writing to cptra_bootfsm_go
+          1 <<< Executing mbox cmd 0x46574c44 (231936 bytes) from SoC
+    163,944 UART: 
+    163,958 UART: Running Caliptra ROM ...
+    164,316 UART: 
+    164,768 UART: [state] WD Timer not started. Device not locked for debugging
+    166,124 UART: [kat] AES-GCM
+    171,661 UART: [kat] KDF-CMAC
+    178,695 UART: [state] LifecycleState = Unprovisioned
+    179,712 UART: [state] DebugLocked = No
+    180,419 UART: [state] WD Timer not started. Device not locked for debugging
+    181,481 UART: [kat] SHA2-256
+  1,741,908 UART: ROM Digest: 15C18918CE2B0CBBBA69473100868008F82B526BD1C05BFB0F869ADB84F53978
+  1,744,474 UART: [kat] ++
+  1,744,608 UART: [kat] sha1
+  1,748,747 UART: [kat] SHA2-256
+  1,750,644 UART: [kat] SHA2-384
+  1,753,460 UART: [kat] SHA2-512
+  1,756,268 UART: [kat] SHA2-512-ACC
+  1,758,132 UART: [kat] SHAKE-256
+  1,759,123 UART: [kat] CSRNG
+  1,759,316 UART: [kat] ECC-384
+  1,771,694 UART: [kat] ECDH
+  1,774,349 UART: [kat] HMAC-384Kdf
+  1,778,969 UART: [kat] HMAC-512Kdf
+  1,784,123 UART: [kat] HKDF-384
+  1,793,656 UART: [kat] HKDF-512
+  1,803,910 UART: [kat] AES-GCM
+  1,809,157 UART: [kat] KDF-CMAC
+  1,813,549 UART: [kat] LMS
+  2,072,539 UART: [kat] MLDSA87
+  2,357,047 UART: [kat] --
+  2,358,511 UART: [cold-reset] ++
+  2,360,932 UART: [idev] ++
+  2,361,080 UART: [idev] CDI.KEYID = 6
+  2,361,405 UART: [idev] ECC SUBJECT.KEYID = 7, MLDSA SUBJECT.KEYID = 8
+  2,362,206 UART: [idev] UDS.KEYID = 0
+  2,370,767 UART: [idev] Erasing UDS.KEYID = 0
+  2,529,938 UART: [idev] Sha1 KeyId Algorithm
+  2,542,499 UART: [idev] Sha1 KeyId Algorithm
+  2,683,564 UART: [idev] --
+  2,691,249 UART: [ldev] ++
+  2,691,397 UART: [ldev] CDI.KEYID = 6
+  2,691,719 UART: [ldev] ECC SUBJECT.KEYID = 5, MLDSA SUBJECT.KEYID = 4
+  2,692,522 UART: [ldev] ECC AUTHORITY.KEYID = 7, MLDSA AUTHORITY.KEYID = 8
+  2,693,409 UART: [ldev] FE.KEYID = 1
+  2,693,807 UART: [ldev] Deriving DOT_STABLE_IDEV.KEYID = 0
+  2,703,230 UART: [ldev] Erasing FE.KEYID = 1
+  2,703,902 UART: [ldev] Deriving DOT_STABLE_LDEV.KEYID = 1
+  2,933,142 UART: [ldev] Signing Cert ECC AUTHORITY.KEYID = 7
+  3,005,459 UART: [ldev] Signing Cert MLDSA AUTHORITY.KEYID = 8
+  3,056,643 UART: [ldev] --
+  3,067,603 UART: [fwproc] Wait for Commands...
+  3,068,755 UART: [fwproc] Recv command 0x46574c44
+  3,069,764 UART: [fwproc] Received Image of size 231936 bytes
+  3,190,906 UART: Fatal Error: 0x000B000F
+  3,191,781 >>> mbox cmd response: failed
+ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 207 filtered out; finished in 19.62s
+

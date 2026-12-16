@@ -1,0 +1,152 @@
+
+running 1 test
+test test_image_validation::test_fmc_entry_point_not_at_load_addr ... warning: unstable feature specified for `-Ctarget-feature`: `relax`
+  |
+  = note: this feature is not stably supported; its behavior can change in the future
+
+warning: unstable feature specified for `-Ctarget-feature`: `unaligned-scalar-mem`
+  |
+  = note: this feature is not stably supported; its behavior can change in the future
+
+warning: unstable feature specified for `-Ctarget-feature`: `relax`
+  |
+  = note: this feature is not stably supported; its behavior can change in the future
+
+warning: unstable feature specified for `-Ctarget-feature`: `unaligned-scalar-mem`
+  |
+  = note: this feature is not stably supported; its behavior can change in the future
+
+warning: unstable feature specified for `-Ctarget-feature`: `relax`
+  |
+  = note: this feature is not stably supported; its behavior can change in the future
+
+warning: unstable feature specified for `-Ctarget-feature`: `unaligned-scalar-mem`
+  |
+  = note: this feature is not stably supported; its behavior can change in the future
+
+          0 writing to cptra_bootfsm_go
+          1 <<< Executing mbox cmd 0x46574c44 (231792 bytes) from SoC
+    163,944 UART: 
+    163,958 UART: Running Caliptra ROM ...
+    164,316 UART: 
+    164,802 UART: [state] WD Timer not started. Device not locked for debugging
+    166,264 UART: [kat] AES-GCM
+    171,403 UART: [kat] KDF-CMAC
+    178,579 UART: [state] LifecycleState = Unprovisioned
+    179,486 UART: [state] DebugLocked = No
+    180,145 UART: [state] WD Timer not started. Device not locked for debugging
+    181,349 UART: [kat] SHA2-256
+  1,741,844 UART: ROM Digest: 15C18918CE2B0CBBBA69473100868008F82B526BD1C05BFB0F869ADB84F53978
+  1,744,358 UART: [kat] ++
+  1,744,492 UART: [kat] sha1
+  1,748,565 UART: [kat] SHA2-256
+  1,750,462 UART: [kat] SHA2-384
+  1,753,334 UART: [kat] SHA2-512
+  1,756,282 UART: [kat] SHA2-512-ACC
+  1,758,146 UART: [kat] SHAKE-256
+  1,759,223 UART: [kat] CSRNG
+  1,759,416 UART: [kat] ECC-384
+  1,771,654 UART: [kat] ECDH
+  1,774,165 UART: [kat] HMAC-384Kdf
+  1,778,749 UART: [kat] HMAC-512Kdf
+  1,783,567 UART: [kat] HKDF-384
+  1,793,786 UART: [kat] HKDF-512
+  1,804,302 UART: [kat] AES-GCM
+  1,810,107 UART: [kat] KDF-CMAC
+  1,814,577 UART: [kat] LMS
+  2,073,567 UART: [kat] MLDSA87
+  2,357,739 UART: [kat] --
+  2,359,281 UART: [cold-reset] ++
+  2,361,710 UART: [idev] ++
+  2,361,858 UART: [idev] CDI.KEYID = 6
+  2,362,183 UART: [idev] ECC SUBJECT.KEYID = 7, MLDSA SUBJECT.KEYID = 8
+  2,362,984 UART: [idev] UDS.KEYID = 0
+  2,371,453 UART: [idev] Erasing UDS.KEYID = 0
+  2,530,373 UART: [idev] Sha1 KeyId Algorithm
+  2,542,958 UART: [idev] Sha1 KeyId Algorithm
+  2,683,989 UART: [idev] --
+  2,691,618 UART: [ldev] ++
+  2,691,766 UART: [ldev] CDI.KEYID = 6
+  2,692,088 UART: [ldev] ECC SUBJECT.KEYID = 5, MLDSA SUBJECT.KEYID = 4
+  2,692,891 UART: [ldev] ECC AUTHORITY.KEYID = 7, MLDSA AUTHORITY.KEYID = 8
+  2,693,778 UART: [ldev] FE.KEYID = 1
+  2,694,368 UART: [ldev] Deriving DOT_STABLE_IDEV.KEYID = 0
+  2,703,727 UART: [ldev] Erasing FE.KEYID = 1
+  2,704,395 UART: [ldev] Deriving DOT_STABLE_LDEV.KEYID = 1
+  2,934,424 UART: [ldev] Signing Cert ECC AUTHORITY.KEYID = 7
+  3,006,361 UART: [ldev] Signing Cert MLDSA AUTHORITY.KEYID = 8
+  3,057,675 UART: [ldev] --
+  3,068,693 UART: [fwproc] Wait for Commands...
+  3,069,691 UART: [fwproc] Recv command 0x46574c44
+  3,070,728 UART: [fwproc] Received Image of size 231792 bytes
+  3,738,789 UART: Fatal Error: 0x000B0067
+  3,739,663 >>> mbox cmd response: failed
+  3,739,663 [EMU] Caliptra Stack Usage Summary:
+  3,739,663 Image [0x00000000-0x00018000] used 76864 bytes (46016 bytes remaining)
+  3,739,663 Image [0x40000000-0x40008000] used 0 bytes (157696 bytes remaining)
+  3,739,663 Image [0x40008000-0x4003c800] used 0 bytes (157696 bytes remaining)
+          0 writing to cptra_bootfsm_go
+          1 <<< Executing mbox cmd 0x46574c44 (231792 bytes) from SoC
+    163,944 UART: 
+    163,958 UART: Running Caliptra ROM ...
+    164,316 UART: 
+    164,952 UART: [state] WD Timer not started. Device not locked for debugging
+    166,298 UART: [kat] AES-GCM
+    171,679 UART: [kat] KDF-CMAC
+    179,055 UART: [state] LifecycleState = Unprovisioned
+    180,002 UART: [state] DebugLocked = No
+    180,495 UART: [state] WD Timer not started. Device not locked for debugging
+    181,711 UART: [kat] SHA2-256
+  1,742,154 UART: ROM Digest: 15C18918CE2B0CBBBA69473100868008F82B526BD1C05BFB0F869ADB84F53978
+  1,744,786 UART: [kat] ++
+  1,744,920 UART: [kat] sha1
+  1,748,801 UART: [kat] SHA2-256
+  1,750,698 UART: [kat] SHA2-384
+  1,753,528 UART: [kat] SHA2-512
+  1,756,528 UART: [kat] SHA2-512-ACC
+  1,758,392 UART: [kat] SHAKE-256
+  1,759,359 UART: [kat] CSRNG
+  1,759,552 UART: [kat] ECC-384
+  1,771,270 UART: [kat] ECDH
+  1,773,735 UART: [kat] HMAC-384Kdf
+  1,778,567 UART: [kat] HMAC-512Kdf
+  1,783,707 UART: [kat] HKDF-384
+  1,793,756 UART: [kat] HKDF-512
+  1,803,892 UART: [kat] AES-GCM
+  1,809,255 UART: [kat] KDF-CMAC
+  1,813,631 UART: [kat] LMS
+  2,072,621 UART: [kat] MLDSA87
+  2,357,228 UART: [kat] --
+  2,358,736 UART: [cold-reset] ++
+  2,361,047 UART: [idev] ++
+  2,361,195 UART: [idev] CDI.KEYID = 6
+  2,361,520 UART: [idev] ECC SUBJECT.KEYID = 7, MLDSA SUBJECT.KEYID = 8
+  2,362,321 UART: [idev] UDS.KEYID = 0
+  2,370,648 UART: [idev] Erasing UDS.KEYID = 0
+  2,530,669 UART: [idev] Sha1 KeyId Algorithm
+  2,543,252 UART: [idev] Sha1 KeyId Algorithm
+  2,684,515 UART: [idev] --
+  2,692,396 UART: [ldev] ++
+  2,692,544 UART: [ldev] CDI.KEYID = 6
+  2,692,866 UART: [ldev] ECC SUBJECT.KEYID = 5, MLDSA SUBJECT.KEYID = 4
+  2,693,669 UART: [ldev] ECC AUTHORITY.KEYID = 7, MLDSA AUTHORITY.KEYID = 8
+  2,694,556 UART: [ldev] FE.KEYID = 1
+  2,695,004 UART: [ldev] Deriving DOT_STABLE_IDEV.KEYID = 0
+  2,704,249 UART: [ldev] Erasing FE.KEYID = 1
+  2,705,173 UART: [ldev] Deriving DOT_STABLE_LDEV.KEYID = 1
+  2,934,691 UART: [ldev] Signing Cert ECC AUTHORITY.KEYID = 7
+  3,007,144 UART: [ldev] Signing Cert MLDSA AUTHORITY.KEYID = 8
+  3,058,240 UART: [ldev] --
+  3,069,272 UART: [fwproc] Wait for Commands...
+  3,070,182 UART: [fwproc] Recv command 0x46574c44
+  3,071,151 UART: [fwproc] Received Image of size 231792 bytes
+  3,221,026 UART: Fatal Error: 0x000B0067
+  3,221,900 >>> mbox cmd response: failed
+  3,221,900 [EMU] Caliptra Stack Usage Summary:
+  3,221,900 Image [0x00000000-0x00018000] used 76864 bytes (46016 bytes remaining)
+  3,221,900 Image [0x40000000-0x40008000] used 0 bytes (157696 bytes remaining)
+  3,221,900 Image [0x40008000-0x4003c800] used 0 bytes (157696 bytes remaining)
+ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 207 filtered out; finished in 16.72s
+

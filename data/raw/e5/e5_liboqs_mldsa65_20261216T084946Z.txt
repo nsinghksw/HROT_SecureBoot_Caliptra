@@ -1,0 +1,24 @@
+Configuration info
+==================
+Target platform:  x86_64-Linux-6.8.0-149-generic
+Compiler:         gcc (11.4.0)
+Compile options:  [-march=native;-Wa,--noexecstack;-fomit-frame-pointer;-fdata-sections;-ffunction-sections;-Wl,--gc-sections;-Wbad-function-cast]
+OQS version:      0.18.0-dev (major: 0, minor: 18, patch: 0, pre-release: -dev)
+Git commit:       unknown
+OpenSSL enabled:  No
+AES:              NI
+SHA-2:            C
+SHA-3:            C
+OQS build flags:  OQS_OPT_TARGET=auto CMAKE_BUILD_TYPE=Release 
+CPU exts compile-time:  ADX AES AVX AVX2 BMI1 BMI2 PCLMULQDQ POPCNT SSE SSE2 SSE3
+
+Speed test
+==========
+Started at 2026-12-16 08:50:01
+Operation                            | Iterations | Total time (s) | Time (us): mean | pop. stdev | CPU cycles: mean          | pop. stdev
+------------------------------------ | ----------:| --------------:| ---------------:| ----------:| -------------------------:| ----------:
+ML-DSA-65                            |            |                |                 |            |                           |           
+keypair                              |      44450 |          3.000 |          67.494 |     88.084 |                    126852 |     165677
+sign                                 |      15657 |          3.002 |         191.715 |    211.530 |                    360490 |     397891
+verify                               |      46779 |          3.000 |          64.132 |     70.795 |                    120552 |     133111
+Ended at 2026-12-16 08:50:10

@@ -1,0 +1,8 @@
+ver - 0x13
+asym - 0x00000080
+hash - 0x00000002
+meas_hash - 0x00000004
+dhe - 0x0010
+aead - 0x0002
+exe_mode - 0x00000000
+SPDM Responder server stopped

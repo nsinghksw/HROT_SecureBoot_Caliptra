@@ -1,0 +1,6 @@
+utc=20261216T084946Z
+liboqs_commit=f555bd2b075660cd4699fcadce738ad4d543bb7d
+OpenSSL 3.0.2 15 Mar 2022 (Library: OpenSSL 3.0.2 15 Mar 2022)
+Linux 6.8.0-149-generic x86_64
+model name	: 12th Gen Intel(R) Core(TM) i7-1250U
+cpus=4

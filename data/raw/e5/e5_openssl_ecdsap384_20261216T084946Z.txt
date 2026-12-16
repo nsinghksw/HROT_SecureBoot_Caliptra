@@ -1,0 +1,9 @@
+Doing 384 bits sign ecdsa's for 3s: 4348 384 bits ECDSA signs in 3.00s
+Doing 384 bits verify ecdsa's for 3s: 4072 384 bits ECDSA verify in 3.00s
+version: 3.0.2
+built on: Thu Nov 26 00:31:53 2026 UTC
+options: bn(64,64)
+compiler: gcc -fPIC -pthread -m64 -Wa,--noexecstack -Wall -Wa,--noexecstack -g -O2 -ffile-prefix-map=/build/openssl-1htOmm/openssl-3.0.2=. -flto=auto -ffat-lto-objects -flto=auto -ffat-lto-objects -fstack-protector-strong -Wformat -Werror=format-security -DOPENSSL_TLS_SECURITY_LEVEL=2 -DOPENSSL_USE_NODELETE -DL_ENDIAN -DOPENSSL_PIC -DOPENSSL_BUILDING_OPENSSL -DNDEBUG -Wdate-time -D_FORTIFY_SOURCE=2
+CPUINFO: OPENSSL_ia32cap=0xfffa32035f8bffff:0x184007a4219c27ab
+                              sign    verify    sign/s verify/s
+ 384 bits ecdsa (nistp384)   0.0007s   0.0007s   1449.3   1357.3

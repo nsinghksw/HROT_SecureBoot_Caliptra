@@ -1,0 +1,13 @@
+ver - 0x13
+asym - 0x00000080
+hash - 0x00000002
+meas_hash - 0x00000004
+dhe - 0x0010
+aead - 0x0002
+exe_conn - 0x0000001e
+exe_session - 0x00000021
+connect success!
+Slot 0: certificate chain matches no provisioned root (LIBSPDM_STATUS_VERIF_NO_AUTHORITY), continuing
+Slot 4: certificate chain matches no provisioned root (LIBSPDM_STATUS_VERIF_NO_AUTHORITY), continuing
+Slot 0: certificate chain matches no provisioned root (LIBSPDM_STATUS_VERIF_NO_AUTHORITY), continuing
+Client stopped

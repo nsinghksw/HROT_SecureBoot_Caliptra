@@ -1,0 +1,22 @@
+
+
+U-Boot 2026.10 (Dec 16 2026 - 08:56:56 +0000)
+
+DRAM:  512 MiB
+using memory 0x5e44d000-0x5f48d000 for malloc()
+Core:  51 devices, 14 uclasses, devicetree: board
+Flash: 64 MiB
+Loading Environment from Flash...*** Warning - bad CRC, using default environment
+
+In:    serial,usbkbd
+Out:   serial,vidconsole
+Err:   serial,vidconsole
+No USB controllers found
+Net:   No ethernet found.
+[?25h
+[2KHit any key to stop autoboot: 0
+HROT_UBOOT_START
+Wrong Image Type for bootm command
+ERROR -91: can't get kernel image!
+HROT_BOOTM_RETURNED
+poweroff ...

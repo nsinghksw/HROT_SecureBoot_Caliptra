@@ -1,0 +1,60 @@
+
+
+U-Boot 2026.10 (Dec 16 2026 - 08:56:56 +0000)
+
+DRAM:  512 MiB
+using memory 0x5e44d000-0x5f48d000 for malloc()
+Core:  51 devices, 14 uclasses, devicetree: board
+Flash: 64 MiB
+Loading Environment from Flash...*** Warning - bad CRC, using default environment
+
+In:    serial,usbkbd
+Out:   serial,vidconsole
+Err:   serial,vidconsole
+No USB controllers found
+Net:   No ethernet found.
+[?25h
+[2KHit any key to stop autoboot: 0
+HROT_UBOOT_START
+## Loading kernel (any) from FIT Image at 50000000 ...
+   Using 'conf-1' configuration
+   Verifying Hash Integrity ... sha256,rsa2048:dev+ OK
+   Trying 'kernel' kernel subimage
+     Description:  unavailable
+     Created:      2026-12-16   8:57:57 UTC
+     Type:         Kernel Image
+     Compression:  uncompressed
+     Data Start:   0x500000a0
+     Data Size:    4194572 Bytes = 4 MiB
+     Architecture: AArch64
+     OS:           Linux
+     Load Address: 0x40400000
+     Entry Point:  0x40400000
+     Hash algo:    sha256
+     Hash value:   178cba60fa490927ec0c4268150127da51192f74263f5c94965033ee418ea284
+   Verifying Hash Integrity ... sha256+ OK
+## Loading fdt (any) from FIT Image at 50000000 ...
+   Using 'conf-1' configuration
+   Verifying Hash Integrity ... sha256,rsa2048:dev+ OK
+   Trying 'fdt' fdt subimage
+     Description:  unavailable
+     Created:      2026-12-16   8:57:57 UTC
+     Type:         Flat Device Tree
+     Compression:  uncompressed
+     Data Start:   0x50400284
+     Data Size:    1048576 Bytes = 1 MiB
+     Architecture: AArch64
+     Hash algo:    sha256
+     Hash value:   6d1d01061ba5db33e209fbec91bcc46547c336651e3d35ec5fbfc068a3bdfbbc
+   Verifying Hash Integrity ... sha256+ OK
+   Booting using the fdt blob at 0x5e474010
+Working FDT set to 5e474010
+   Loading Kernel Image to 40400000
+Moving Image from 0x40400000 to 0x40000000, end=0x40000090
+   Loading Device Tree to 000000005d123000, end 000000005d225fff ... OK
+Working FDT set to 5d123000
+
+Starting kernel ...
+
+
+HROT_KERNEL_REACHED

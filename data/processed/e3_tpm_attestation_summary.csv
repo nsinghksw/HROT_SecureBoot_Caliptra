@@ -1,0 +1,7 @@
+scenario,trials,expected,observed (mode),matched,quote ms median,appraise ms median,reason
+good,30,accept,accept,30/30,23.0,20.0,matches_reference
+tampered,30,reject,reject,30/30,23.0,20.0,pcr_mismatch_vs_reference
+replay,30,reject,reject,30/30,22.0,12.0,quote_signature_or_nonce_invalid
+swapped,30,reject,reject,30/30,23.0,12.0,quote_signature_or_nonce_invalid
+forged_pcrs,30,reject,reject,30/30,23.0,12.0,quote_signature_or_nonce_invalid
+reordered,30,reject,reject,30/30,23.0,19.0,pcr_mismatch_vs_reference

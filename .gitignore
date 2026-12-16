@@ -1,0 +1,7 @@
+# build trees and tool caches live outside the repository (see run_all.sh / HROT_WORK)
+hrot-work/
+*.o
+*.elf
+__pycache__/
+.DS_Store
+Thumbs.db

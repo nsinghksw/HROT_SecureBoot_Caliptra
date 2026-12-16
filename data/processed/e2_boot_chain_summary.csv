@@ -1,0 +1,10 @@
+scenario,trials,expected,observed (mode),matched
+good,20,boot,boot,20/20
+tampered,20,reject,reject,20/20
+wrong_key,20,reject,reject,20/20
+unsigned,20,reject,reject,20/20
+legacy_uimage,20,reject,reject,20/20
+anchor_removed,20,boot,boot,20/20
+verity_good,20,accept,accept,20/20
+verity_block_tamper,20,reject,reject,20/20
+verity_wrong_root_hash,20,reject,reject,20/20

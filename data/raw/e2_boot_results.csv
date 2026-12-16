@@ -1,0 +1,181 @@
+scenario,trial,expected,observed,detail,utc_time
+good,1,boot,boot,payload_reached,2026-12-16T08:57:57Z
+tampered,1,reject,reject,Bad Data Hash,2026-12-16T08:57:58Z
+wrong_key,1,reject,reject,Verification failed for 'conf-1' config node,2026-12-16T08:57:58Z
+unsigned,1,reject,reject,No 'signature' subnode found for 'conf-1' config node,2026-12-16T08:57:59Z
+legacy_uimage,1,reject,reject,Wrong Image Type for bootm command,2026-12-16T08:57:59Z
+anchor_removed,1,boot,boot,payload_reached,2026-12-16T08:57:59Z
+verity_good,1,accept,accept,verify_ok,2026-12-16T08:57:59Z
+verity_block_tamper,1,reject,reject,verify_failed_tampered_block_3851,2026-12-16T08:58:00Z
+verity_wrong_root_hash,1,reject,reject,verify_failed,2026-12-16T08:58:00Z
+good,2,boot,boot,payload_reached,2026-12-16T08:58:00Z
+tampered,2,reject,reject,Bad Data Hash,2026-12-16T08:58:01Z
+wrong_key,2,reject,reject,Verification failed for 'conf-1' config node,2026-12-16T08:58:01Z
+unsigned,2,reject,reject,No 'signature' subnode found for 'conf-1' config node,2026-12-16T08:58:01Z
+legacy_uimage,2,reject,reject,Wrong Image Type for bootm command,2026-12-16T08:58:02Z
+anchor_removed,2,boot,boot,payload_reached,2026-12-16T08:58:02Z
+verity_good,2,accept,accept,verify_ok,2026-12-16T08:58:02Z
+verity_block_tamper,2,reject,reject,verify_failed_tampered_block_892,2026-12-16T08:58:02Z
+verity_wrong_root_hash,2,reject,reject,verify_failed,2026-12-16T08:58:03Z
+good,3,boot,boot,payload_reached,2026-12-16T08:58:03Z
+tampered,3,reject,reject,Bad Data Hash,2026-12-16T08:58:04Z
+wrong_key,3,reject,reject,Verification failed for 'conf-1' config node,2026-12-16T08:58:04Z
+unsigned,3,reject,reject,No 'signature' subnode found for 'conf-1' config node,2026-12-16T08:58:05Z
+legacy_uimage,3,reject,reject,Wrong Image Type for bootm command,2026-12-16T08:58:05Z
+anchor_removed,3,boot,boot,payload_reached,2026-12-16T08:58:06Z
+verity_good,3,accept,accept,verify_ok,2026-12-16T08:58:06Z
+verity_block_tamper,3,reject,reject,verify_failed_tampered_block_1791,2026-12-16T08:58:06Z
+verity_wrong_root_hash,3,reject,reject,verify_failed,2026-12-16T08:58:06Z
+good,4,boot,boot,payload_reached,2026-12-16T08:58:07Z
+tampered,4,reject,reject,Bad Data Hash,2026-12-16T08:58:07Z
+wrong_key,4,reject,reject,Verification failed for 'conf-1' config node,2026-12-16T08:58:08Z
+unsigned,4,reject,reject,No 'signature' subnode found for 'conf-1' config node,2026-12-16T08:58:08Z
+legacy_uimage,4,reject,reject,Wrong Image Type for bootm command,2026-12-16T08:58:08Z
+anchor_removed,4,boot,boot,payload_reached,2026-12-16T08:58:09Z
+verity_good,4,accept,accept,verify_ok,2026-12-16T08:58:09Z
+verity_block_tamper,4,reject,reject,verify_failed_tampered_block_355,2026-12-16T08:58:09Z
+verity_wrong_root_hash,4,reject,reject,verify_failed,2026-12-16T08:58:09Z
+good,5,boot,boot,payload_reached,2026-12-16T08:58:09Z
+tampered,5,reject,reject,Bad Data Hash,2026-12-16T08:58:10Z
+wrong_key,5,reject,reject,Verification failed for 'conf-1' config node,2026-12-16T08:58:10Z
+unsigned,5,reject,reject,No 'signature' subnode found for 'conf-1' config node,2026-12-16T08:58:10Z
+legacy_uimage,5,reject,reject,Wrong Image Type for bootm command,2026-12-16T08:58:11Z
+anchor_removed,5,boot,boot,payload_reached,2026-12-16T08:58:11Z
+verity_good,5,accept,accept,verify_ok,2026-12-16T08:58:11Z
+verity_block_tamper,5,reject,reject,verify_failed_tampered_block_730,2026-12-16T08:58:11Z
+verity_wrong_root_hash,5,reject,reject,verify_failed,2026-12-16T08:58:12Z
+good,6,boot,boot,payload_reached,2026-12-16T08:58:12Z
+tampered,6,reject,reject,Bad Data Hash,2026-12-16T08:58:12Z
+wrong_key,6,reject,reject,Verification failed for 'conf-1' config node,2026-12-16T08:58:13Z
+unsigned,6,reject,reject,No 'signature' subnode found for 'conf-1' config node,2026-12-16T08:58:13Z
+legacy_uimage,6,reject,reject,Wrong Image Type for bootm command,2026-12-16T08:58:14Z
+anchor_removed,6,boot,boot,payload_reached,2026-12-16T08:58:14Z
+verity_good,6,accept,accept,verify_ok,2026-12-16T08:58:15Z
+verity_block_tamper,6,reject,reject,verify_failed_tampered_block_2413,2026-12-16T08:58:15Z
+verity_wrong_root_hash,6,reject,reject,verify_failed,2026-12-16T08:58:15Z
+good,7,boot,boot,payload_reached,2026-12-16T08:58:16Z
+tampered,7,reject,reject,Bad Data Hash,2026-12-16T08:58:17Z
+wrong_key,7,reject,reject,Verification failed for 'conf-1' config node,2026-12-16T08:58:17Z
+unsigned,7,reject,reject,No 'signature' subnode found for 'conf-1' config node,2026-12-16T08:58:18Z
+legacy_uimage,7,reject,reject,Wrong Image Type for bootm command,2026-12-16T08:58:19Z
+anchor_removed,7,boot,boot,payload_reached,2026-12-16T08:58:20Z
+verity_good,7,accept,accept,verify_ok,2026-12-16T08:58:21Z
+verity_block_tamper,7,reject,reject,verify_failed_tampered_block_588,2026-12-16T08:58:21Z
+verity_wrong_root_hash,7,reject,reject,verify_failed,2026-12-16T08:58:21Z
+good,8,boot,boot,payload_reached,2026-12-16T08:58:22Z
+tampered,8,reject,reject,Bad Data Hash,2026-12-16T08:58:23Z
+wrong_key,8,reject,reject,Verification failed for 'conf-1' config node,2026-12-16T08:58:24Z
+unsigned,8,reject,reject,No 'signature' subnode found for 'conf-1' config node,2026-12-16T08:58:24Z
+legacy_uimage,8,reject,reject,Wrong Image Type for bootm command,2026-12-16T08:58:24Z
+anchor_removed,8,boot,boot,payload_reached,2026-12-16T08:58:25Z
+verity_good,8,accept,accept,verify_ok,2026-12-16T08:58:25Z
+verity_block_tamper,8,reject,reject,verify_failed_tampered_block_368,2026-12-16T08:58:26Z
+verity_wrong_root_hash,8,reject,reject,verify_failed,2026-12-16T08:58:26Z
+good,9,boot,boot,payload_reached,2026-12-16T08:58:27Z
+tampered,9,reject,reject,Bad Data Hash,2026-12-16T08:58:27Z
+wrong_key,9,reject,reject,Verification failed for 'conf-1' config node,2026-12-16T08:58:28Z
+unsigned,9,reject,reject,No 'signature' subnode found for 'conf-1' config node,2026-12-16T08:58:29Z
+legacy_uimage,9,reject,reject,Wrong Image Type for bootm command,2026-12-16T08:58:29Z
+anchor_removed,9,boot,boot,payload_reached,2026-12-16T08:58:30Z
+verity_good,9,accept,accept,verify_ok,2026-12-16T08:58:30Z
+verity_block_tamper,9,reject,reject,verify_failed_tampered_block_3102,2026-12-16T08:58:30Z
+verity_wrong_root_hash,9,reject,reject,verify_failed,2026-12-16T08:58:30Z
+good,10,boot,boot,payload_reached,2026-12-16T08:58:31Z
+tampered,10,reject,reject,Bad Data Hash,2026-12-16T08:58:32Z
+wrong_key,10,reject,reject,Verification failed for 'conf-1' config node,2026-12-16T08:58:32Z
+unsigned,10,reject,reject,No 'signature' subnode found for 'conf-1' config node,2026-12-16T08:58:33Z
+legacy_uimage,10,reject,reject,Wrong Image Type for bootm command,2026-12-16T08:58:33Z
+anchor_removed,10,boot,boot,payload_reached,2026-12-16T08:58:34Z
+verity_good,10,accept,accept,verify_ok,2026-12-16T08:58:34Z
+verity_block_tamper,10,reject,reject,verify_failed_tampered_block_993,2026-12-16T08:58:34Z
+verity_wrong_root_hash,10,reject,reject,verify_failed,2026-12-16T08:58:34Z
+good,11,boot,boot,payload_reached,2026-12-16T08:58:35Z
+tampered,11,reject,reject,Bad Data Hash,2026-12-16T08:58:36Z
+wrong_key,11,reject,reject,Verification failed for 'conf-1' config node,2026-12-16T08:58:36Z
+unsigned,11,reject,reject,No 'signature' subnode found for 'conf-1' config node,2026-12-16T08:58:37Z
+legacy_uimage,11,reject,reject,Wrong Image Type for bootm command,2026-12-16T08:58:38Z
+anchor_removed,11,boot,boot,payload_reached,2026-12-16T08:58:39Z
+verity_good,11,accept,accept,verify_ok,2026-12-16T08:58:39Z
+verity_block_tamper,11,reject,reject,verify_failed_tampered_block_440,2026-12-16T08:58:39Z
+verity_wrong_root_hash,11,reject,reject,verify_failed,2026-12-16T08:58:39Z
+good,12,boot,boot,payload_reached,2026-12-16T08:58:40Z
+tampered,12,reject,reject,Bad Data Hash,2026-12-16T08:58:41Z
+wrong_key,12,reject,reject,Verification failed for 'conf-1' config node,2026-12-16T08:58:41Z
+unsigned,12,reject,reject,No 'signature' subnode found for 'conf-1' config node,2026-12-16T08:58:42Z
+legacy_uimage,12,reject,reject,Wrong Image Type for bootm command,2026-12-16T08:58:42Z
+anchor_removed,12,boot,boot,payload_reached,2026-12-16T08:58:43Z
+verity_good,12,accept,accept,verify_ok,2026-12-16T08:58:43Z
+verity_block_tamper,12,reject,reject,verify_failed_tampered_block_1835,2026-12-16T08:58:43Z
+verity_wrong_root_hash,12,reject,reject,verify_failed,2026-12-16T08:58:43Z
+good,13,boot,boot,payload_reached,2026-12-16T08:58:44Z
+tampered,13,reject,reject,Bad Data Hash,2026-12-16T08:58:45Z
+wrong_key,13,reject,reject,Verification failed for 'conf-1' config node,2026-12-16T08:58:45Z
+unsigned,13,reject,reject,No 'signature' subnode found for 'conf-1' config node,2026-12-16T08:58:46Z
+legacy_uimage,13,reject,reject,Wrong Image Type for bootm command,2026-12-16T08:58:46Z
+anchor_removed,13,boot,boot,payload_reached,2026-12-16T08:58:47Z
+verity_good,13,accept,accept,verify_ok,2026-12-16T08:58:47Z
+verity_block_tamper,13,reject,reject,verify_failed_tampered_block_2506,2026-12-16T08:58:47Z
+verity_wrong_root_hash,13,reject,reject,verify_failed,2026-12-16T08:58:47Z
+good,14,boot,boot,payload_reached,2026-12-16T08:58:48Z
+tampered,14,reject,reject,Bad Data Hash,2026-12-16T08:58:49Z
+wrong_key,14,reject,reject,Verification failed for 'conf-1' config node,2026-12-16T08:58:49Z
+unsigned,14,reject,reject,No 'signature' subnode found for 'conf-1' config node,2026-12-16T08:58:50Z
+legacy_uimage,14,reject,reject,Wrong Image Type for bootm command,2026-12-16T08:58:50Z
+anchor_removed,14,boot,boot,payload_reached,2026-12-16T08:58:51Z
+verity_good,14,accept,accept,verify_ok,2026-12-16T08:58:51Z
+verity_block_tamper,14,reject,reject,verify_failed_tampered_block_997,2026-12-16T08:58:51Z
+verity_wrong_root_hash,14,reject,reject,verify_failed,2026-12-16T08:58:52Z
+good,15,boot,boot,payload_reached,2026-12-16T08:58:52Z
+tampered,15,reject,reject,Bad Data Hash,2026-12-16T08:58:53Z
+wrong_key,15,reject,reject,Verification failed for 'conf-1' config node,2026-12-16T08:58:54Z
+unsigned,15,reject,reject,No 'signature' subnode found for 'conf-1' config node,2026-12-16T08:58:54Z
+legacy_uimage,15,reject,reject,Wrong Image Type for bootm command,2026-12-16T08:58:54Z
+anchor_removed,15,boot,boot,payload_reached,2026-12-16T08:58:55Z
+verity_good,15,accept,accept,verify_ok,2026-12-16T08:58:56Z
+verity_block_tamper,15,reject,reject,verify_failed_tampered_block_2751,2026-12-16T08:58:56Z
+verity_wrong_root_hash,15,reject,reject,verify_failed,2026-12-16T08:58:56Z
+good,16,boot,boot,payload_reached,2026-12-16T08:58:57Z
+tampered,16,reject,reject,Bad Data Hash,2026-12-16T08:58:57Z
+wrong_key,16,reject,reject,Verification failed for 'conf-1' config node,2026-12-16T08:58:58Z
+unsigned,16,reject,reject,No 'signature' subnode found for 'conf-1' config node,2026-12-16T08:58:58Z
+legacy_uimage,16,reject,reject,Wrong Image Type for bootm command,2026-12-16T08:58:59Z
+anchor_removed,16,boot,boot,payload_reached,2026-12-16T08:58:59Z
+verity_good,16,accept,accept,verify_ok,2026-12-16T08:59:00Z
+verity_block_tamper,16,reject,reject,verify_failed_tampered_block_2054,2026-12-16T08:59:00Z
+verity_wrong_root_hash,16,reject,reject,verify_failed,2026-12-16T08:59:00Z
+good,17,boot,boot,payload_reached,2026-12-16T08:59:01Z
+tampered,17,reject,reject,Bad Data Hash,2026-12-16T08:59:01Z
+wrong_key,17,reject,reject,Verification failed for 'conf-1' config node,2026-12-16T08:59:02Z
+unsigned,17,reject,reject,No 'signature' subnode found for 'conf-1' config node,2026-12-16T08:59:02Z
+legacy_uimage,17,reject,reject,Wrong Image Type for bootm command,2026-12-16T08:59:03Z
+anchor_removed,17,boot,boot,payload_reached,2026-12-16T08:59:04Z
+verity_good,17,accept,accept,verify_ok,2026-12-16T08:59:04Z
+verity_block_tamper,17,reject,reject,verify_failed_tampered_block_976,2026-12-16T08:59:04Z
+verity_wrong_root_hash,17,reject,reject,verify_failed,2026-12-16T08:59:05Z
+good,18,boot,boot,payload_reached,2026-12-16T08:59:05Z
+tampered,18,reject,reject,Bad Data Hash,2026-12-16T08:59:06Z
+wrong_key,18,reject,reject,Verification failed for 'conf-1' config node,2026-12-16T08:59:06Z
+unsigned,18,reject,reject,No 'signature' subnode found for 'conf-1' config node,2026-12-16T08:59:07Z
+legacy_uimage,18,reject,reject,Wrong Image Type for bootm command,2026-12-16T08:59:08Z
+anchor_removed,18,boot,boot,payload_reached,2026-12-16T08:59:08Z
+verity_good,18,accept,accept,verify_ok,2026-12-16T08:59:08Z
+verity_block_tamper,18,reject,reject,verify_failed_tampered_block_3923,2026-12-16T08:59:09Z
+verity_wrong_root_hash,18,reject,reject,verify_failed,2026-12-16T08:59:09Z
+good,19,boot,boot,payload_reached,2026-12-16T08:59:10Z
+tampered,19,reject,reject,Bad Data Hash,2026-12-16T08:59:10Z
+wrong_key,19,reject,reject,Verification failed for 'conf-1' config node,2026-12-16T08:59:11Z
+unsigned,19,reject,reject,No 'signature' subnode found for 'conf-1' config node,2026-12-16T08:59:11Z
+legacy_uimage,19,reject,reject,Wrong Image Type for bootm command,2026-12-16T08:59:12Z
+anchor_removed,19,boot,boot,payload_reached,2026-12-16T08:59:13Z
+verity_good,19,accept,accept,verify_ok,2026-12-16T08:59:13Z
+verity_block_tamper,19,reject,reject,verify_failed_tampered_block_3951,2026-12-16T08:59:13Z
+verity_wrong_root_hash,19,reject,reject,verify_failed,2026-12-16T08:59:13Z
+good,20,boot,boot,payload_reached,2026-12-16T08:59:14Z
+tampered,20,reject,reject,Bad Data Hash,2026-12-16T08:59:15Z
+wrong_key,20,reject,reject,Verification failed for 'conf-1' config node,2026-12-16T08:59:15Z
+unsigned,20,reject,reject,No 'signature' subnode found for 'conf-1' config node,2026-12-16T08:59:16Z
+legacy_uimage,20,reject,reject,Wrong Image Type for bootm command,2026-12-16T08:59:16Z
+anchor_removed,20,boot,boot,payload_reached,2026-12-16T08:59:17Z
+verity_good,20,accept,accept,verify_ok,2026-12-16T08:59:17Z
+verity_block_tamper,20,reject,reject,verify_failed_tampered_block_1093,2026-12-16T08:59:17Z
+verity_wrong_root_hash,20,reject,reject,verify_failed,2026-12-16T08:59:17Z

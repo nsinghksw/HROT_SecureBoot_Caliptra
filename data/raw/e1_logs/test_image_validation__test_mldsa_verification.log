@@ -1,0 +1,95 @@
+
+running 1 test
+test test_image_validation::test_mldsa_verification ... warning: unstable feature specified for `-Ctarget-feature`: `relax`
+  |
+  = note: this feature is not stably supported; its behavior can change in the future
+
+warning: unstable feature specified for `-Ctarget-feature`: `unaligned-scalar-mem`
+  |
+  = note: this feature is not stably supported; its behavior can change in the future
+
+          0 writing to cptra_bootfsm_go
+warning: unstable feature specified for `-Ctarget-feature`: `relax`
+  |
+  = note: this feature is not stably supported; its behavior can change in the future
+
+warning: unstable feature specified for `-Ctarget-feature`: `unaligned-scalar-mem`
+  |
+  = note: this feature is not stably supported; its behavior can change in the future
+
+warning: unstable feature specified for `-Ctarget-feature`: `relax`
+  |
+  = note: this feature is not stably supported; its behavior can change in the future
+
+warning: unstable feature specified for `-Ctarget-feature`: `unaligned-scalar-mem`
+  |
+  = note: this feature is not stably supported; its behavior can change in the future
+
+          1 <<< Executing mbox cmd 0x46574c44 (131072 bytes) from SoC
+    163,944 UART: 
+    163,958 UART: Running Caliptra ROM ...
+    164,316 UART: 
+    164,870 UART: [state] WD Timer not started. Device not locked for debugging
+    166,352 UART: [kat] AES-GCM
+    171,681 UART: [kat] KDF-CMAC
+    179,317 UART: [state] LifecycleState = Unprovisioned
+    180,338 UART: [state] DebugLocked = No
+    180,889 UART: [state] WD Timer not started. Device not locked for debugging
+    182,031 UART: [kat] SHA2-256
+  1,742,434 UART: ROM Digest: 15C18918CE2B0CBBBA69473100868008F82B526BD1C05BFB0F869ADB84F53978
+  1,745,050 UART: [kat] ++
+  1,745,184 UART: [kat] sha1
+  1,749,003 UART: [kat] SHA2-256
+  1,750,900 UART: [kat] SHA2-384
+  1,753,862 UART: [kat] SHA2-512
+  1,756,924 UART: [kat] SHA2-512-ACC
+  1,758,788 UART: [kat] SHAKE-256
+  1,759,775 UART: [kat] CSRNG
+  1,759,968 UART: [kat] ECC-384
+  1,771,570 UART: [kat] ECDH
+  1,774,067 UART: [kat] HMAC-384Kdf
+  1,778,957 UART: [kat] HMAC-512Kdf
+  1,784,041 UART: [kat] HKDF-384
+  1,793,786 UART: [kat] HKDF-512
+  1,804,016 UART: [kat] AES-GCM
+  1,809,119 UART: [kat] KDF-CMAC
+  1,813,491 UART: [kat] LMS
+  2,072,481 UART: [kat] MLDSA87
+  2,356,910 UART: [kat] --
+  2,358,494 UART: [cold-reset] ++
+  2,360,625 UART: [idev] ++
+  2,360,773 UART: [idev] CDI.KEYID = 6
+  2,361,098 UART: [idev] ECC SUBJECT.KEYID = 7, MLDSA SUBJECT.KEYID = 8
+  2,361,899 UART: [idev] UDS.KEYID = 0
+  2,369,886 UART: [idev] Erasing UDS.KEYID = 0
+  2,529,826 UART: [idev] Sha1 KeyId Algorithm
+  2,542,537 UART: [idev] Sha1 KeyId Algorithm
+  2,683,574 UART: [idev] --
+  2,691,279 UART: [ldev] ++
+  2,691,427 UART: [ldev] CDI.KEYID = 6
+  2,691,749 UART: [ldev] ECC SUBJECT.KEYID = 5, MLDSA SUBJECT.KEYID = 4
+  2,692,552 UART: [ldev] ECC AUTHORITY.KEYID = 7, MLDSA AUTHORITY.KEYID = 8
+  2,693,439 UART: [ldev] FE.KEYID = 1
+  2,694,011 UART: [ldev] Deriving DOT_STABLE_IDEV.KEYID = 0
+  2,703,472 UART: [ldev] Erasing FE.KEYID = 1
+  2,704,324 UART: [ldev] Deriving DOT_STABLE_LDEV.KEYID = 1
+  2,934,494 UART: [ldev] Signing Cert ECC AUTHORITY.KEYID = 7
+  3,006,725 UART: [ldev] Signing Cert MLDSA AUTHORITY.KEYID = 8
+  3,057,701 UART: [ldev] --
+  3,068,589 UART: [fwproc] Wait for Commands...
+  3,069,797 UART: [fwproc] Recv command 0x46574c44
+  3,070,852 UART: [fwproc] Received Image of size 131072 bytes
+  3,225,588 UART: [fwproc] Img verified ecc=0 MLDSA=0 svn=0 fuse_svn=0
+  3,254,984 UART: [fwproc] Load FMC at address 0x40000000 len 16384
+  3,276,459 UART: [fwproc] Load Runtime at address 0x40004000 len 97732
+  4,664,244 >>> mbox cmd response: success
+  4,664,641 UART: [fwproc] Initializing chain, length 128 (max 128)
+  5,103,628 UART: [fwproc] Chain initialized
+  5,104,389 UART: [afmc] ++
+  5,345,513 UART: [afmc] Signing Cert ECC AUTHORITY.KEYID = 5
+  5,455,509 UART: [afmc] Signing Cert MLDSA AUTHORITY.KEYID = 4
+  5,510,583 UART: [afmc] --
+ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 207 filtered out; finished in 2.24s
+

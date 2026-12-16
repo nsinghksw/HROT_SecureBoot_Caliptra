@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use these scripts or data, please cite the paper."
+title: "A Hardware Root-of-Trust Architecture for Secure Boot using FPGA-Hosted Caliptra with a Post-Quantum Migration Profile: experiment scripts and data"
+authors:
+  - family-names: Singh
+    given-names: Nishant
+    email: nsinghksw@gmail.com
+    affiliation: Central Washington University
+  - family-names: Kumar
+    given-names: Raj
+    email: raj.axion@gmail.com
+    affiliation: Georgia Institute of Technology
+  - family-names: Singh
+    given-names: Sanidhya
+    email: sanidhya.shrey.2007@gmail.com
+    affiliation: Bellevue College
+license: MIT
+repository-code: "https://github.com/nsinghksw/HROT_SecureBoot_Caliptra"
+date-released: 2026-12-16
+keywords: [Caliptra, hardware root of trust, verified boot, measured boot, remote attestation, SPDM, post-quantum cryptography]

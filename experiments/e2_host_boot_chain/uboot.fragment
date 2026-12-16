@@ -1,0 +1,11 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Nishant Singh <nsinghksw@gmail.com>, Sanidhya Singh <sanidhya.shrey.2007@gmail.com>, Raj Kumar <raj.axion@gmail.com>
+CONFIG_LEGACY_IMAGE_FORMAT=n
+CONFIG_FIT_SIGNATURE=y
+CONFIG_RSA=y
+CONFIG_FIT_VERBOSE=y
+CONFIG_BOOTDELAY=0
+CONFIG_USE_BOOTCOMMAND=y
+CONFIG_BOOTCOMMAND="echo HROT_UBOOT_START; bootm 0x50000000#conf-1; echo HROT_BOOTM_RETURNED; poweroff"
+CONFIG_CMD_POWEROFF=y
+CONFIG_TOOLS_MKEFICAPSULE=n

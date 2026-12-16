@@ -1,0 +1,5 @@
+scenario,trials,expected,observed (mode),matched,wall ms median,wall ms p95
+good,30,success,success,30/30,617.5,1451
+untrusted_root,30,no_authority,no_authority,30/30,648.0,1353
+tampered_chain,30,responder_refused_chain,responder_refused_chain,30/30,37.5,64
+wrong_key,30,auth_failed,auth_failed,30/30,62.5,101
