@@ -1,0 +1,13 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Nishant Singh <nsinghksw@gmail.com>, Sanidhya Singh <sanidhya.shrey.2007@gmail.com>, Raj Kumar <raj.axion@gmail.com>
+# U-Boot options added on top of rpi_arm64_defconfig for the Raspberry Pi 4 prototype.
+# FIT images must carry a configuration signature made with a key that is present in the
+# control device tree (required = "conf"); legacy uImages are compiled out.
+CONFIG_FIT=y
+CONFIG_FIT_SIGNATURE=y
+CONFIG_RSA=y
+CONFIG_FIT_VERBOSE=y
+CONFIG_LEGACY_IMAGE_FORMAT=n
+CONFIG_BOOTDELAY=0
+CONFIG_USE_BOOTCOMMAND=y
+CONFIG_TOOLS_MKEFICAPSULE=n

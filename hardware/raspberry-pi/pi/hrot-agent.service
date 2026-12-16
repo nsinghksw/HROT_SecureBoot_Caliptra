@@ -1,0 +1,14 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Nishant Singh <nsinghksw@gmail.com>, Sanidhya Singh <sanidhya.shrey.2007@gmail.com>, Raj Kumar <raj.axion@gmail.com>
+[Unit]
+Description=HRoT prototype boot agent (measure, verify, report)
+After=local-fs.target dev-tpmrm0.device
+Wants=dev-tpmrm0.device
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/sbin/hrot-agent.sh
+RemainAfterExit=yes
+
+[Install]
+WantedBy=multi-user.target

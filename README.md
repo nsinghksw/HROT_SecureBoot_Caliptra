@@ -42,6 +42,14 @@ detected in every trial and every approved configuration was accepted in every t
   (`LIBSPDM_STATUS_VERIF_NO_AUTHORITY`) but, under its sample policy, continues. The fleet
   appraisal policy must treat this status as a failure.
 
+## Hardware prototype (Raspberry Pi 4)
+
+`hardware/raspberry-pi/` contains a complete plan and scripts to repeat E2-E5 on real hardware:
+a Raspberry Pi 4 with a discrete TPM 2.0, U-Boot verified boot on the SD-card boot path, a
+relay-switched power supply for cold-boot and power-loss trials, and SPDM and remote appraisal
+over the network. See `hardware/raspberry-pi/README.md` for the hardware list, wiring, setup
+and run steps.
+
 ## Repository layout
 
 ```
@@ -52,6 +60,7 @@ analysis/summarize.py    raw logs -> tables (standard library only)
 data/raw/                CSV results, UART/requester/responder logs, SPDM packet captures, benchmark outputs
 data/processed/          tables used in the paper
 paper/                   pointer to the preprint
+hardware/raspberry-pi/   Raspberry Pi 4 + TPM prototype: plan, Pi scripts, Pico firmware, host test driver
 ```
 
 ## Reproducing the results
